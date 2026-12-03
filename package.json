@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-search-searxng",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "private": true,
   "description": "Local SearXNG provider for the DeepSeek Harness web_search tool",
   "license": "MIT",
@@ -23,16 +23,16 @@
   },
   "engines": {
     "node": "^24.22.3 || >=26.13.1",
-    "dsh": "0.2.3-alpha.2"
+    "dsh": "0.2.3-alpha.3"
   },
   "scripts": {
     "test": "node --test"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-web": "0.2.3-alpha.2"
+    "@deepseek-ai/dsh-web": "0.2.3-alpha.3"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-web": "0.2.3-alpha.2"
+    "@deepseek-ai/dsh-web": "0.2.3-alpha.3"
   },
   "files": [
     "index.js",
